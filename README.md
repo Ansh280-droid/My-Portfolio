@@ -1,4 +1,4 @@
-# 🌐 Portfolio Website
+<img width="1920" height="1080" alt="Screenshot (24)" src="https://github.com/user-attachments/assets/1ac091d9-a54c-4cfe-94e6-cc882047affb" /># 🌐 Portfolio Website
 
 This repository contains the source code for my **personal portfolio website** built using **HTML, CSS, and JavaScript**.
 The website showcases my skills, projects, and education in a modern and responsive design.
@@ -69,7 +69,10 @@ in any web browser.
 
 ### 👨‍💻 About / Skills Section
 
+<img width="1920" height="1080" alt="Screenshot (24)" src="https://github.com/user-attachments/assets/c2865493-8633-4540-9b77-ad814a4c4cad" />
+
 <img width="1920" height="1080" alt="Screenshot (26)" src="https://github.com/user-attachments/assets/31e03825-e346-4ce8-ac7d-433ce7a5622d" />
+
 
 
 ### 📂 Projects Section
