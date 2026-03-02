@@ -64,19 +64,23 @@ in any web browser.
 
 ### 🏠 Home Section
 
-![Home Screenshot](screenshots/home.png)
+<img width="1920" height="1080" alt="Screenshot (23)" src="https://github.com/user-attachments/assets/26a7f4ae-f76b-4386-b792-71efadc8e22c" />
+
 
 ### 👨‍💻 About / Skills Section
 
-![Skills Screenshot](screenshots/skills.png)
+<img width="1920" height="1080" alt="Screenshot (26)" src="https://github.com/user-attachments/assets/31e03825-e346-4ce8-ac7d-433ce7a5622d" />
+
 
 ### 📂 Projects Section
 
-![Projects Screenshot](screenshots/projects.png)
+<img width="1920" height="1080" alt="Screenshot (25)" src="https://github.com/user-attachments/assets/65bc9d77-40b1-45e4-8981-a534f38b6fe8" />
+
 
 ### 🎓 Education Section
 
-![Education Screenshot](screenshots/education.png)
+<img width="1920" height="1080" alt="Screenshot (28)" src="https://github.com/user-attachments/assets/585b490c-a1c8-4aaf-9b59-2cd6afd48a7e" />
+
 
 ---
 
